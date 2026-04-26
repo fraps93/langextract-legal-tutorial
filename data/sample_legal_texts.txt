@@ -1,0 +1,23 @@
+=== CIRCOLARE N. 3/2024 — Ministero della PA — Adempimenti GDPR ===
+Le pubbliche amministrazioni, ai sensi dell'art. 5 GDPR, trattano i dati
+secondo i principi di liceità e trasparenza. Entro il 30 giugno 2024
+ciascun ente aggiornerà il RAT (art. 30 GDPR). In caso di data breach
+la notifica al Garante avviene entro 72 ore (art. 33 GDPR).
+Le sanzioni raggiungono il 4% del fatturato annuo o 20 milioni di euro
+(art. 83 GDPR).
+
+=== AI ACT — REG. (UE) 2024/1689 — ARTT. 6 E 9 ===
+I fornitori di sistemi di IA ad alto rischio (art. 6) devono istituire
+un sistema di gestione dei rischi prima dell'immissione sul mercato (art. 9).
+L'AI Office presso la Commissione Europea vigila sui modelli GPAI.
+I sistemi vietati dall'art. 5, inclusi quelli di social scoring, comportano
+sanzioni fino al 7% del fatturato mondiale o 35 milioni di euro.
+La registrazione nella banca dati UE è obbligatoria entro 12 mesi.
+
+=== BANDO DI GARA — COMUNE DI MILANO — CIG 9923847A1B ===
+Affidamento servizi ICT. Base d'asta: €480.000 IVA esclusa. Durata: 36 mesi.
+I concorrenti devono avere certificazione ISO/IEC 27001 e fatturato specifico
+≥ €200.000 negli ultimi tre esercizi (art. 100 D.Lgs. 36/2023).
+Sono esclusi i soggetti con condanne per corruzione o frode (art. 94 D.Lgs. 36/2023).
+Offerte entro le ore 12:00 del 15 maggio 2024 su piattaforma SINTEL.
+Aggiudicazione con offerta economicamente più vantaggiosa (art. 108 D.Lgs. 36/2023).

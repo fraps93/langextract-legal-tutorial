@@ -1,0 +1,213 @@
+<style>
+.lx-highlight { position: relative; border-radius:3px; padding:1px 2px;}
+.lx-highlight .lx-tooltip {
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out;
+  background: #333;
+  color: #fff;
+  text-align: left;
+  border-radius: 4px;
+  padding: 6px 8px;
+  position: absolute;
+  z-index: 1000;
+  bottom: 125%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 12px;
+  max-width: 240px;
+  white-space: normal;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+.lx-highlight:hover .lx-tooltip { visibility: visible; opacity:1; }
+.lx-animated-wrapper { max-width: 100%; font-family: Arial, sans-serif; }
+.lx-controls {
+  background: #fafafa; border: 1px solid #90caf9; border-radius: 8px;
+  padding: 12px; margin-bottom: 16px;
+}
+.lx-button-row {
+  display: flex; justify-content: center; gap: 8px; margin-bottom: 12px;
+}
+.lx-control-btn {
+  background: #4285f4; color: white; border: none; border-radius: 4px;
+  padding: 8px 16px; cursor: pointer; font-size: 13px; font-weight: 500;
+  transition: background-color 0.2s;
+}
+.lx-control-btn:hover { background: #3367d6; }
+.lx-progress-container {
+  margin-bottom: 8px;
+}
+.lx-progress-slider {
+  width: 100%; margin: 0; appearance: none; height: 6px;
+  background: #ddd; border-radius: 3px; outline: none;
+}
+.lx-progress-slider::-webkit-slider-thumb {
+  appearance: none; width: 18px; height: 18px; background: #4285f4;
+  border-radius: 50%; cursor: pointer;
+}
+.lx-progress-slider::-moz-range-thumb {
+  width: 18px; height: 18px; background: #4285f4; border-radius: 50%;
+  cursor: pointer; border: none;
+}
+.lx-status-text {
+  text-align: center; font-size: 12px; color: #666; margin-top: 4px;
+}
+.lx-text-window {
+  font-family: monospace; white-space: pre-wrap; border: 1px solid #90caf9;
+  padding: 12px; max-height: 260px; overflow-y: auto; margin-bottom: 12px;
+  line-height: 1.6;
+}
+.lx-attributes-panel {
+  background: #fafafa; border: 1px solid #90caf9; border-radius: 6px;
+  padding: 8px 10px; margin-top: 8px; font-size: 13px;
+}
+.lx-current-highlight {
+  border-bottom: 4px solid #ff4444;
+  font-weight: bold;
+  animation: lx-pulse 1s ease-in-out;
+}
+@keyframes lx-pulse {
+  0% { text-decoration-color: #ff4444; }
+  50% { text-decoration-color: #ff0000; }
+  100% { text-decoration-color: #ff4444; }
+}
+.lx-legend {
+  font-size: 12px; margin-bottom: 8px;
+  padding-bottom: 8px; border-bottom: 1px solid #e0e0e0;
+}
+.lx-label {
+  display: inline-block;
+  padding: 2px 4px;
+  border-radius: 3px;
+  margin-right: 4px;
+  color: #000;
+}
+.lx-attr-key {
+  font-weight: 600;
+  color: #1565c0;
+  letter-spacing: 0.3px;
+}
+.lx-attr-value {
+  font-weight: 400;
+  opacity: 0.85;
+  letter-spacing: 0.2px;
+}
+
+/* Add optimizations with larger fonts and better readability for GIFs */
+.lx-gif-optimized .lx-text-window { font-size: 16px; line-height: 1.8; }
+.lx-gif-optimized .lx-attributes-panel { font-size: 15px; }
+.lx-gif-optimized .lx-current-highlight { text-decoration-thickness: 4px; }
+</style>
+    <div class="lx-animated-wrapper lx-gif-optimized">
+      <div class="lx-attributes-panel">
+        <div class="lx-legend">Highlights Legend: <span class="lx-label" style="background-color:#D2E3FC;">autorita</span> <span class="lx-label" style="background-color:#C8E6C9;">obbligo</span> <span class="lx-label" style="background-color:#FEF0C3;">riferimento_normativo</span> <span class="lx-label" style="background-color:#F9DEDC;">sanzione</span> <span class="lx-label" style="background-color:#FFDDBE;">scadenza</span> <span class="lx-label" style="background-color:#EADDFF;">soggetto_obbligato</span></div>
+        <div id="attributesContainer"></div>
+      </div>
+      <div class="lx-text-window" id="textWindow">
+
+=== CIRCOLARE N. 3/2024 : Ministero della PA : Adempimenti GDPR ===
+<span class="lx-highlight lx-current-highlight" data-idx="0" style="background-color:#EADDFF;">Le pubbliche amministrazioni</span>, ai sensi dell&#x27;<span class="lx-highlight" data-idx="1" style="background-color:#FEF0C3;">art. 5 GDPR</span>, trattano i dati
+secondo i principi di liceità e trasparenza. <span class="lx-highlight" data-idx="2" style="background-color:#FFDDBE;">Entro il 30 giugno 2024</span>
+ciascun ente <span class="lx-highlight" data-idx="3" style="background-color:#C8E6C9;">aggiornerà il RAT</span> (<span class="lx-highlight" data-idx="4" style="background-color:#FEF0C3;">art. 30 GDPR</span>). In caso di data breach
+<span class="lx-highlight" data-idx="5" style="background-color:#C8E6C9;">la notifica al Garante avviene <span class="lx-highlight" data-idx="6" style="background-color:#FFDDBE;">entro 72 ore</span></span> (<span class="lx-highlight" data-idx="7" style="background-color:#FEF0C3;">art. 33 GDPR</span>).
+Le sanzioni raggiungono <span class="lx-highlight" data-idx="8" style="background-color:#F9DEDC;">il 4% del fatturato annuo o 20 milioni di euro</span>
+(<span class="lx-highlight" data-idx="9" style="background-color:#FEF0C3;">art. 83 GDPR</span>).
+
+=== AI ACT : REG. (UE) 2024/1689 : ARTT. 6 E 9 ===
+<span class="lx-highlight" data-idx="10" style="background-color:#EADDFF;">I fornitori di sistemi di IA ad alto rischio</span> (<span class="lx-highlight" data-idx="11" style="background-color:#FEF0C3;">art. 6</span>) devono <span class="lx-highlight" data-idx="12" style="background-color:#C8E6C9;">istituire
+un sistema di gestione dei rischi</span> prima dell&#x27;immissione sul mercato (<span class="lx-highlight" data-idx="13" style="background-color:#FEF0C3;">art. 9</span>).
+L&#x27;<span class="lx-highlight" data-idx="14" style="background-color:#D2E3FC;">AI Office presso la Commissione Europea</span> vigila sui modelli GPAI.
+I sistemi vietati dall&#x27;art. 5, inclusi quelli di social scoring, comportano
+sanzioni <span class="lx-highlight" data-idx="15" style="background-color:#F9DEDC;">fino al 7% del fatturato mondiale o 35 milioni di euro</span>.
+La registrazione nella banca dati UE è obbligatoria <span class="lx-highlight" data-idx="16" style="background-color:#FFDDBE;">entro 12 mesi</span>.
+
+=== BANDO DI GARA : <span class="lx-highlight" data-idx="17" style="background-color:#D2E3FC;">COMUNE DI MILANO</span> : CIG 9923847A1B ===
+Affidamento servizi ICT. Base d&#x27;asta: €480.000 IVA esclusa. Durata: 36 mesi.
+<span class="lx-highlight" data-idx="18" style="background-color:#C8E6C9;">I concorrenti devono avere certificazione ISO/IEC 27001 e fatturato specifico</span>
+≥ €200.000 negli ultimi tre esercizi (<span class="lx-highlight" data-idx="19" style="background-color:#FEF0C3;">art. 100 D.Lgs. 36/2023</span>).
+Sono esclusi i soggetti con condanne per corruzione o frode (<span class="lx-highlight" data-idx="20" style="background-color:#FEF0C3;">art. 94 D.Lgs. 36/2023</span>).
+Offerte <span class="lx-highlight" data-idx="21" style="background-color:#FFDDBE;">entro le ore 12:00 del 15 maggio 2024</span> su piattaforma SINTEL.
+Aggiudicazione con offerta economicamente più vantaggiosa (<span class="lx-highlight" data-idx="22" style="background-color:#FEF0C3;">art. 108 D.Lgs. 36/2023</span>).
+
+      </div>
+      <div class="lx-controls">
+        <div class="lx-button-row">
+          <button class="lx-control-btn" onclick="playPause()">▶️ Play</button>
+          <button class="lx-control-btn" onclick="prevExtraction()">⏮ Previous</button>
+          <button class="lx-control-btn" onclick="nextExtraction()">⏭ Next</button>
+        </div>
+        <div class="lx-progress-container">
+          <input type="range" id="progressSlider" class="lx-progress-slider"
+                 min="0" max="22" value="0"
+                 onchange="jumpToExtraction(this.value)">
+        </div>
+        <div class="lx-status-text">
+          Entity <span id="entityInfo">1/23</span> |
+          Pos <span id="posInfo">[113-124]</span>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (function() {
+        const extractions = [{"index": 0, "class": "soggetto_obbligato", "text": "Le pubbliche amministrazioni", "color": "#EADDFF", "startPos": 69, "endPos": 97, "beforeText": "\n=== CIRCOLARE N. 3/2024 : Ministero della PA : Adempimenti GDPR ===\n", "extractionText": "Le pubbliche amministrazioni", "afterText": ", ai sensi dell&#x27;art. 5 GDPR, trattano i dati\nsecondo i principi di liceit\u00e0 e trasparenza. Entro il 30 giugno 2024\nciascun ente aggiorner\u00e0 il RAT (art.", "attributesHtml": "<div><strong>class:</strong> soggetto_obbligato</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">categoria</span>: <span class=\"lx-attr-value\">ente pubblico</span>, <span class=\"lx-attr-key\">ambito</span>: <span class=\"lx-attr-value\">trattamento dati</span>}</div>"}, {"index": 1, "class": "riferimento_normativo", "text": "art. 5 GDPR", "color": "#FEF0C3", "startPos": 113, "endPos": 124, "beforeText": "\n=== CIRCOLARE N. 3/2024 : Ministero della PA : Adempimenti GDPR ===\nLe pubbliche amministrazioni, ai sensi dell&#x27;", "extractionText": "art. 5 GDPR", "afterText": ", trattano i dati\nsecondo i principi di liceit\u00e0 e trasparenza. Entro il 30 giugno 2024\nciascun ente aggiorner\u00e0 il RAT (art. 30 GDPR). In caso di data ", "attributesHtml": "<div><strong>class:</strong> riferimento_normativo</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">tipo</span>: <span class=\"lx-attr-value\">regolamento europeo</span>, <span class=\"lx-attr-key\">articolo</span>: <span class=\"lx-attr-value\">5</span>, <span class=\"lx-attr-key\">norma</span>: <span class=\"lx-attr-value\">GDPR</span>}</div>"}, {"index": 2, "class": "scadenza", "text": "Entro il 30 giugno 2024", "color": "#FFDDBE", "startPos": 187, "endPos": 210, "beforeText": "della PA : Adempimenti GDPR ===\nLe pubbliche amministrazioni, ai sensi dell&#x27;art. 5 GDPR, trattano i dati\nsecondo i principi di liceit\u00e0 e trasparenza. ", "extractionText": "Entro il 30 giugno 2024", "afterText": "\nciascun ente aggiorner\u00e0 il RAT (art. 30 GDPR). In caso di data breach\nla notifica al Garante avviene entro 72 ore (art. 33 GDPR).\nLe sanzioni raggiun", "attributesHtml": "<div><strong>class:</strong> scadenza</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">tipo</span>: <span class=\"lx-attr-value\">deadline</span>, <span class=\"lx-attr-key\">riferimento</span>: <span class=\"lx-attr-value\">aggiornamento RAT</span>}</div>"}, {"index": 3, "class": "obbligo", "text": "aggiorner\u00e0 il RAT", "color": "#C8E6C9", "startPos": 224, "endPos": 241, "beforeText": "bbliche amministrazioni, ai sensi dell&#x27;art. 5 GDPR, trattano i dati\nsecondo i principi di liceit\u00e0 e trasparenza. Entro il 30 giugno 2024\nciascun ente ", "extractionText": "aggiorner\u00e0 il RAT", "afterText": " (art. 30 GDPR). In caso di data breach\nla notifica al Garante avviene entro 72 ore (art. 33 GDPR).\nLe sanzioni raggiungono il 4% del fatturato annuo ", "attributesHtml": "<div><strong>class:</strong> obbligo</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">soggetto_collegato</span>: <span class=\"lx-attr-value\">ciascun ente</span>, <span class=\"lx-attr-key\">fonte_normativa</span>: <span class=\"lx-attr-value\">art. 30 GDPR</span>, <span class=\"lx-attr-key\">tipo</span>: <span class=\"lx-attr-value\">adempimento procedurale</span>}</div>"}, {"index": 4, "class": "riferimento_normativo", "text": "art. 30 GDPR", "color": "#FEF0C3", "startPos": 243, "endPos": 255, "beforeText": "ioni, ai sensi dell&#x27;art. 5 GDPR, trattano i dati\nsecondo i principi di liceit\u00e0 e trasparenza. Entro il 30 giugno 2024\nciascun ente aggiorner\u00e0 il RAT (", "extractionText": "art. 30 GDPR", "afterText": "). In caso di data breach\nla notifica al Garante avviene entro 72 ore (art. 33 GDPR).\nLe sanzioni raggiungono il 4% del fatturato annuo o 20 milioni d", "attributesHtml": "<div><strong>class:</strong> riferimento_normativo</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">tipo</span>: <span class=\"lx-attr-value\">regolamento europeo</span>, <span class=\"lx-attr-key\">articolo</span>: <span class=\"lx-attr-value\">30</span>, <span class=\"lx-attr-key\">norma</span>: <span class=\"lx-attr-value\">GDPR</span>}</div>"}, {"index": 5, "class": "obbligo", "text": "la notifica al Garante avviene entro 72 ore", "color": "#C8E6C9", "startPos": 281, "endPos": 324, "beforeText": "ano i dati\nsecondo i principi di liceit\u00e0 e trasparenza. Entro il 30 giugno 2024\nciascun ente aggiorner\u00e0 il RAT (art. 30 GDPR). In caso di data breach\n", "extractionText": "la notifica al Garante avviene entro 72 ore", "afterText": " (art. 33 GDPR).\nLe sanzioni raggiungono il 4% del fatturato annuo o 20 milioni di euro\n(art. 83 GDPR).\n\n=== AI ACT : REG. (UE) 2024/1689 : ARTT. 6 E ", "attributesHtml": "<div><strong>class:</strong> obbligo</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">soggetto_collegato</span>: <span class=\"lx-attr-value\">ente (in caso di data breach)</span>, <span class=\"lx-attr-key\">fonte_normativa</span>: <span class=\"lx-attr-value\">art. 33 GDPR</span>, <span class=\"lx-attr-key\">tipo</span>: <span class=\"lx-attr-value\">adempimento procedurale</span>}</div>"}, {"index": 6, "class": "scadenza", "text": "entro 72 ore", "color": "#FFDDBE", "startPos": 312, "endPos": 324, "beforeText": "i liceit\u00e0 e trasparenza. Entro il 30 giugno 2024\nciascun ente aggiorner\u00e0 il RAT (art. 30 GDPR). In caso di data breach\nla notifica al Garante avviene ", "extractionText": "entro 72 ore", "afterText": " (art. 33 GDPR).\nLe sanzioni raggiungono il 4% del fatturato annuo o 20 milioni di euro\n(art. 83 GDPR).\n\n=== AI ACT : REG. (UE) 2024/1689 : ARTT. 6 E ", "attributesHtml": "<div><strong>class:</strong> scadenza</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">tipo</span>: <span class=\"lx-attr-value\">time_limit</span>, <span class=\"lx-attr-key\">giorni_numerici</span>: <span class=\"lx-attr-value\">72</span>, <span class=\"lx-attr-key\">riferimento</span>: <span class=\"lx-attr-value\">notifica data breach</span>}</div>"}, {"index": 7, "class": "riferimento_normativo", "text": "art. 33 GDPR", "color": "#FEF0C3", "startPos": 326, "endPos": 338, "beforeText": "asparenza. Entro il 30 giugno 2024\nciascun ente aggiorner\u00e0 il RAT (art. 30 GDPR). In caso di data breach\nla notifica al Garante avviene entro 72 ore (", "extractionText": "art. 33 GDPR", "afterText": ").\nLe sanzioni raggiungono il 4% del fatturato annuo o 20 milioni di euro\n(art. 83 GDPR).\n\n=== AI ACT : REG. (UE) 2024/1689 : ARTT. 6 E 9 ===\nI fornit", "attributesHtml": "<div><strong>class:</strong> riferimento_normativo</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">tipo</span>: <span class=\"lx-attr-value\">regolamento europeo</span>, <span class=\"lx-attr-key\">articolo</span>: <span class=\"lx-attr-value\">33</span>, <span class=\"lx-attr-key\">norma</span>: <span class=\"lx-attr-value\">GDPR</span>}</div>"}, {"index": 8, "class": "sanzione", "text": "il 4% del fatturato annuo o 20 milioni di euro", "color": "#F9DEDC", "startPos": 365, "endPos": 411, "beforeText": "cun ente aggiorner\u00e0 il RAT (art. 30 GDPR). In caso di data breach\nla notifica al Garante avviene entro 72 ore (art. 33 GDPR).\nLe sanzioni raggiungono ", "extractionText": "il 4% del fatturato annuo o 20 milioni di euro", "afterText": "\n(art. 83 GDPR).\n\n=== AI ACT : REG. (UE) 2024/1689 : ARTT. 6 E 9 ===\nI fornitori di sistemi di IA ad alto rischio (art. 6) devono istituire\nun sistema", "attributesHtml": "<div><strong>class:</strong> sanzione</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">massimo_importo</span>: <span class=\"lx-attr-value\">il 4% del fatturato annuo o 20 milioni di euro</span>, <span class=\"lx-attr-key\">tipo</span>: <span class=\"lx-attr-value\">multa pecuniaria</span>, <span class=\"lx-attr-key\">norma_di_riferimento</span>: <span class=\"lx-attr-value\">art. 83 GDPR</span>}</div>"}, {"index": 9, "class": "riferimento_normativo", "text": "art. 83 GDPR", "color": "#FEF0C3", "startPos": 413, "endPos": 425, "beforeText": "so di data breach\nla notifica al Garante avviene entro 72 ore (art. 33 GDPR).\nLe sanzioni raggiungono il 4% del fatturato annuo o 20 milioni di euro\n(", "extractionText": "art. 83 GDPR", "afterText": ").\n\n=== AI ACT : REG. (UE) 2024/1689 : ARTT. 6 E 9 ===\nI fornitori di sistemi di IA ad alto rischio (art. 6) devono istituire\nun sistema di gestione d", "attributesHtml": "<div><strong>class:</strong> riferimento_normativo</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">tipo</span>: <span class=\"lx-attr-value\">articolo</span>, <span class=\"lx-attr-key\">articolo</span>: <span class=\"lx-attr-value\">83</span>, <span class=\"lx-attr-key\">norma</span>: <span class=\"lx-attr-value\">GDPR</span>}</div>"}, {"index": 10, "class": "soggetto_obbligato", "text": "I fornitori di sistemi di IA ad alto rischio", "color": "#EADDFF", "startPos": 480, "endPos": 524, "beforeText": " 33 GDPR).\nLe sanzioni raggiungono il 4% del fatturato annuo o 20 milioni di euro\n(art. 83 GDPR).\n\n=== AI ACT : REG. (UE) 2024/1689 : ARTT. 6 E 9 ===\n", "extractionText": "I fornitori di sistemi di IA ad alto rischio", "afterText": " (art. 6) devono istituire\nun sistema di gestione dei rischi prima dell&#x27;immissione sul mercato (art. 9).\nL&#x27;AI Office presso la Commissione Europea vig", "attributesHtml": "<div><strong>class:</strong> soggetto_obbligato</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">categoria</span>: <span class=\"lx-attr-value\">impresa privata</span>, <span class=\"lx-attr-key\">ambito</span>: <span class=\"lx-attr-value\">sistemi di IA</span>}</div>"}, {"index": 11, "class": "riferimento_normativo", "text": "art. 6", "color": "#FEF0C3", "startPos": 526, "endPos": 532, "beforeText": "atturato annuo o 20 milioni di euro\n(art. 83 GDPR).\n\n=== AI ACT : REG. (UE) 2024/1689 : ARTT. 6 E 9 ===\nI fornitori di sistemi di IA ad alto rischio (", "extractionText": "art. 6", "afterText": ") devono istituire\nun sistema di gestione dei rischi prima dell&#x27;immissione sul mercato (art. 9).\nL&#x27;AI Office presso la Commissione Europea vigila sui ", "attributesHtml": "<div><strong>class:</strong> riferimento_normativo</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">tipo</span>: <span class=\"lx-attr-value\">articolo</span>, <span class=\"lx-attr-key\">articolo</span>: <span class=\"lx-attr-value\">6</span>, <span class=\"lx-attr-key\">norma</span>: <span class=\"lx-attr-value\">AI ACT : REG. (UE) 2024/1689</span>}</div>"}, {"index": 12, "class": "obbligo", "text": "istituire un sistema di gestione dei rischi", "color": "#C8E6C9", "startPos": 541, "endPos": 584, "beforeText": "o 20 milioni di euro\n(art. 83 GDPR).\n\n=== AI ACT : REG. (UE) 2024/1689 : ARTT. 6 E 9 ===\nI fornitori di sistemi di IA ad alto rischio (art. 6) devono ", "extractionText": "istituire\nun sistema di gestione dei rischi", "afterText": " prima dell&#x27;immissione sul mercato (art. 9).\nL&#x27;AI Office presso la Commissione Europea vigila sui modelli GPAI.\nI sistemi vietati dall&#x27;art. 5, inclusi", "attributesHtml": "<div><strong>class:</strong> obbligo</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">soggetto_collegato</span>: <span class=\"lx-attr-value\">I fornitori di sistemi di IA ad alto rischio</span>, <span class=\"lx-attr-key\">fonte_normativa</span>: <span class=\"lx-attr-value\">art. 6</span>, <span class=\"lx-attr-key\">tipo</span>: <span class=\"lx-attr-value\">adempimento organizzativo</span>}</div>"}, {"index": 13, "class": "riferimento_normativo", "text": "art. 9", "color": "#FEF0C3", "startPos": 620, "endPos": 626, "beforeText": "6 E 9 ===\nI fornitori di sistemi di IA ad alto rischio (art. 6) devono istituire\nun sistema di gestione dei rischi prima dell&#x27;immissione sul mercato (", "extractionText": "art. 9", "afterText": ").\nL&#x27;AI Office presso la Commissione Europea vigila sui modelli GPAI.\nI sistemi vietati dall&#x27;art. 5, inclusi quelli di social scoring, comportano\nsanz", "attributesHtml": "<div><strong>class:</strong> riferimento_normativo</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">tipo</span>: <span class=\"lx-attr-value\">articolo</span>, <span class=\"lx-attr-key\">articolo</span>: <span class=\"lx-attr-value\">9</span>, <span class=\"lx-attr-key\">norma</span>: <span class=\"lx-attr-value\">AI ACT : REG. (UE) 2024/1689</span>}</div>"}, {"index": 14, "class": "autorita", "text": "AI Office presso la Commissione Europea", "color": "#D2E3FC", "startPos": 631, "endPos": 670, "beforeText": " fornitori di sistemi di IA ad alto rischio (art. 6) devono istituire\nun sistema di gestione dei rischi prima dell&#x27;immissione sul mercato (art. 9).\nL&#x27;", "extractionText": "AI Office presso la Commissione Europea", "afterText": " vigila sui modelli GPAI.\nI sistemi vietati dall&#x27;art. 5, inclusi quelli di social scoring, comportano\nsanzioni fino al 7% del fatturato mondiale o 35 ", "attributesHtml": "<div><strong>class:</strong> autorita</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">tipo</span>: <span class=\"lx-attr-value\">organo di supervisione</span>, <span class=\"lx-attr-key\">funzione</span>: <span class=\"lx-attr-value\">vigilanza modelli GPAI</span>}</div>"}, {"index": 15, "class": "sanzione", "text": "fino al 7% del fatturato mondiale o 35 milioni di euro", "color": "#F9DEDC", "startPos": 781, "endPos": 835, "beforeText": "AI Office presso la Commissione Europea vigila sui modelli GPAI.\nI sistemi vietati dall&#x27;art. 5, inclusi quelli di social scoring, comportano\nsanzioni ", "extractionText": "fino al 7% del fatturato mondiale o 35 milioni di euro", "afterText": ".\nLa registrazione nella banca dati UE \u00e8 obbligatoria entro 12 mesi.\n\n=== BANDO DI GARA : COMUNE DI MILANO : CIG 9923847A1B ===\nAffidamento servizi IC", "attributesHtml": "<div><strong>class:</strong> sanzione</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">massimo_importo</span>: <span class=\"lx-attr-value\">7% del fatturato mondiale o 35 milioni di euro</span>, <span class=\"lx-attr-key\">tipo</span>: <span class=\"lx-attr-value\">multa finanziaria</span>, <span class=\"lx-attr-key\">norma_di_riferimento</span>: <span class=\"lx-attr-value\">non specificata</span>}</div>"}, {"index": 16, "class": "scadenza", "text": "entro 12 mesi", "color": "#FFDDBE", "startPos": 889, "endPos": 902, "beforeText": "li di social scoring, comportano\nsanzioni fino al 7% del fatturato mondiale o 35 milioni di euro.\nLa registrazione nella banca dati UE \u00e8 obbligatoria ", "extractionText": "entro 12 mesi", "afterText": ".\n\n=== BANDO DI GARA : COMUNE DI MILANO : CIG 9923847A1B ===\nAffidamento servizi ICT. Base d&#x27;asta: \u20ac480.000 IVA esclusa. Durata: 36 mesi.\nI concorrent", "attributesHtml": "<div><strong>class:</strong> scadenza</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">tipo</span>: <span class=\"lx-attr-value\">deadline</span>, <span class=\"lx-attr-key\">riferimento</span>: <span class=\"lx-attr-value\">registrazione banca dati UE</span>}</div>"}, {"index": 17, "class": "autorita", "text": "COMUNE DI MILANO", "color": "#D2E3FC", "startPos": 925, "endPos": 941, "beforeText": "zioni fino al 7% del fatturato mondiale o 35 milioni di euro.\nLa registrazione nella banca dati UE \u00e8 obbligatoria entro 12 mesi.\n\n=== BANDO DI GARA : ", "extractionText": "COMUNE DI MILANO", "afterText": " : CIG 9923847A1B ===\nAffidamento servizi ICT. Base d&#x27;asta: \u20ac480.000 IVA esclusa. Durata: 36 mesi.\nI concorrenti devono avere certificazione ISO/IEC 2", "attributesHtml": "<div><strong>class:</strong> autorita</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">tipo</span>: <span class=\"lx-attr-value\">ente locale</span>, <span class=\"lx-attr-key\">funzione</span>: <span class=\"lx-attr-value\">bandiere di gara</span>}</div>"}, {"index": 18, "class": "obbligo", "text": "I concorrenti devono avere certificazione ISO/IEC 27001 e fatturato specifico", "color": "#C8E6C9", "startPos": 1040, "endPos": 1117, "beforeText": "ntro 12 mesi.\n\n=== BANDO DI GARA : COMUNE DI MILANO : CIG 9923847A1B ===\nAffidamento servizi ICT. Base d&#x27;asta: \u20ac480.000 IVA esclusa. Durata: 36 mesi.\n", "extractionText": "I concorrenti devono avere certificazione ISO/IEC 27001 e fatturato specifico", "afterText": "\n\u2265 \u20ac200.000 negli ultimi tre esercizi (art. 100 D.Lgs. 36/2023).\nSono esclusi i soggetti con condanne per corruzione o frode (art. 94 D.Lgs. 36/2023).", "attributesHtml": "<div><strong>class:</strong> obbligo</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">soggetto_collegato</span>: <span class=\"lx-attr-value\">I concorrenti</span>, <span class=\"lx-attr-key\">fonte_normativa</span>: <span class=\"lx-attr-value\">BANDO DI GARA</span>, <span class=\"lx-attr-key\">tipo</span>: <span class=\"lx-attr-value\">requisito tecnico/economico</span>}</div>"}, {"index": 19, "class": "riferimento_normativo", "text": "art. 100 D.Lgs. 36/2023", "color": "#FEF0C3", "startPos": 1156, "endPos": 1179, "beforeText": "000 IVA esclusa. Durata: 36 mesi.\nI concorrenti devono avere certificazione ISO/IEC 27001 e fatturato specifico\n\u2265 \u20ac200.000 negli ultimi tre esercizi (", "extractionText": "art. 100 D.Lgs. 36/2023", "afterText": ").\nSono esclusi i soggetti con condanne per corruzione o frode (art. 94 D.Lgs. 36/2023).\nOfferte entro le ore 12:00 del 15 maggio 2024 su piattaforma ", "attributesHtml": "<div><strong>class:</strong> riferimento_normativo</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">tipo</span>: <span class=\"lx-attr-value\">decreto legislativo</span>, <span class=\"lx-attr-key\">articolo</span>: <span class=\"lx-attr-value\">100</span>, <span class=\"lx-attr-key\">norma</span>: <span class=\"lx-attr-value\">D.Lgs. 36/2023</span>}</div>"}, {"index": 20, "class": "riferimento_normativo", "text": "art. 94 D.Lgs. 36/2023", "color": "#FEF0C3", "startPos": 1243, "endPos": 1265, "beforeText": "01 e fatturato specifico\n\u2265 \u20ac200.000 negli ultimi tre esercizi (art. 100 D.Lgs. 36/2023).\nSono esclusi i soggetti con condanne per corruzione o frode (", "extractionText": "art. 94 D.Lgs. 36/2023", "afterText": ").\nOfferte entro le ore 12:00 del 15 maggio 2024 su piattaforma SINTEL.\nAggiudicazione con offerta economicamente pi\u00f9 vantaggiosa (art. 108 D.Lgs. 36/", "attributesHtml": "<div><strong>class:</strong> riferimento_normativo</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">tipo</span>: <span class=\"lx-attr-value\">decreto legislativo</span>, <span class=\"lx-attr-key\">articolo</span>: <span class=\"lx-attr-value\">94</span>, <span class=\"lx-attr-key\">norma</span>: <span class=\"lx-attr-value\">D.Lgs. 36/2023</span>}</div>"}, {"index": 21, "class": "scadenza", "text": "entro le ore 12:00 del 15 maggio 2024", "color": "#FFDDBE", "startPos": 1276, "endPos": 1313, "beforeText": "00 negli ultimi tre esercizi (art. 100 D.Lgs. 36/2023).\nSono esclusi i soggetti con condanne per corruzione o frode (art. 94 D.Lgs. 36/2023).\nOfferte ", "extractionText": "entro le ore 12:00 del 15 maggio 2024", "afterText": " su piattaforma SINTEL.\nAggiudicazione con offerta economicamente pi\u00f9 vantaggiosa (art. 108 D.Lgs. 36/2023).\n", "attributesHtml": "<div><strong>class:</strong> scadenza</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">tipo</span>: <span class=\"lx-attr-value\">deadline</span>, <span class=\"lx-attr-key\">riferimento</span>: <span class=\"lx-attr-value\">offerta</span>}</div>"}, {"index": 22, "class": "riferimento_normativo", "text": "art. 108 D.Lgs. 36/2023", "color": "#FEF0C3", "startPos": 1396, "endPos": 1419, "beforeText": ". 94 D.Lgs. 36/2023).\nOfferte entro le ore 12:00 del 15 maggio 2024 su piattaforma SINTEL.\nAggiudicazione con offerta economicamente pi\u00f9 vantaggiosa (", "extractionText": "art. 108 D.Lgs. 36/2023", "afterText": ").\n", "attributesHtml": "<div><strong>class:</strong> riferimento_normativo</div><div><strong>attributes:</strong> {<span class=\"lx-attr-key\">tipo</span>: <span class=\"lx-attr-value\">decreto legislativo</span>, <span class=\"lx-attr-key\">articolo</span>: <span class=\"lx-attr-value\">108</span>, <span class=\"lx-attr-key\">norma</span>: <span class=\"lx-attr-value\">D.Lgs. 36/2023</span>}</div>"}];
+        let currentIndex = 0;
+        let isPlaying = false;
+        let animationInterval = null;
+        let animationSpeed = 1.0;
+
+        function updateDisplay() {
+          const extraction = extractions[currentIndex];
+          if (!extraction) return;
+
+          document.getElementById('attributesContainer').innerHTML = extraction.attributesHtml;
+          document.getElementById('entityInfo').textContent = (currentIndex + 1) + '/' + extractions.length;
+          document.getElementById('posInfo').textContent = '[' + extraction.startPos + '-' + extraction.endPos + ']';
+          document.getElementById('progressSlider').value = currentIndex;
+
+          const playBtn = document.querySelector('.lx-control-btn');
+          if (playBtn) playBtn.textContent = isPlaying ? '⏸ Pause' : '▶️ Play';
+
+          const prevHighlight = document.querySelector('.lx-text-window .lx-current-highlight');
+          if (prevHighlight) prevHighlight.classList.remove('lx-current-highlight');
+          const currentSpan = document.querySelector('.lx-text-window span[data-idx="' + currentIndex + '"]');
+          if (currentSpan) {
+            currentSpan.classList.add('lx-current-highlight');
+            currentSpan.scrollIntoView({block: 'center', behavior: 'smooth'});
+          }
+        }
+
+        function nextExtraction() {
+          currentIndex = (currentIndex + 1) % extractions.length;
+          updateDisplay();
+        }
+
+        function prevExtraction() {
+          currentIndex = (currentIndex - 1 + extractions.length) % extractions.length;
+          updateDisplay();
+        }
+
+        function jumpToExtraction(index) {
+          currentIndex = parseInt(index);
+          updateDisplay();
+        }
+
+        function playPause() {
+          if (isPlaying) {
+            clearInterval(animationInterval);
+            isPlaying = false;
+          } else {
+            animationInterval = setInterval(nextExtraction, animationSpeed * 1000);
+            isPlaying = true;
+          }
+          updateDisplay();
+        }
+
+        window.playPause = playPause;
+        window.nextExtraction = nextExtraction;
+        window.prevExtraction = prevExtraction;
+        window.jumpToExtraction = jumpToExtraction;
+
+        updateDisplay();
+      })();
+    </script>
